@@ -44,7 +44,7 @@ In the future, I would like to improve the application by adding a graphical int
 
 ## Project Screenshot
 
-![Song Lyrics Search Engine](screenshot.jpeg)
+![Song Lyrics Search Engine](Demoscreenshot.jpeg)
 
 The search engine displaying matching songs based on a user's search query.
 
